@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: genai-config
+  namespace: genai
+data:
+  WEAVIATE_URL: "http://weaviate.genai.svc.cluster.local:8080"
+  MODEL_API_URL: "http://<gpu-vm-ip>:8000/generate"
+  TOP_K: "5"
+  CHUNK_SIZE: "800"
+  CHUNK_OVERLAP: "150"
